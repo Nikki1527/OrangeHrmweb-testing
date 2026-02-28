@@ -1,0 +1,42 @@
+{
+  "name": "orangehrm-test-automation",
+  "version": "1.0.0",
+  "description": "Page Object Model based Test Automation Framework for Orange HRM",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "wdio config/wdio.conf.ts",
+    "test:headless": "wdio config/wdio.conf.ts --headless",
+    "test:chrome": "wdio config/wdio.conf.ts --capabilities.browserName=chrome",
+    "test:firefox": "wdio config/wdio.conf.ts --capabilities.browserName=firefox",
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "lint": "eslint src/**/*.ts tests/**/*.ts",
+    "format": "prettier --write src/**/*.ts tests/**/*.ts"
+  },
+  "keywords": [
+    "test-automation",
+    "page-object-model",
+    "webdriver.io",
+    "orangehrm"
+  ],
+  "author": "QA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "@wdio/cli": "^8.27.0",
+    "@wdio/local-runner": "^8.27.0",
+    "@wdio/mocha-framework": "^8.27.0",
+    "@wdio/spec-reporter": "^8.27.0",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0",
+    "rimraf": "^5.0.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3",
+    "webdriverio": "^8.27.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
